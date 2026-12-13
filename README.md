@@ -6,9 +6,9 @@
 
 An entry for the make.fun bounty "Funniest One-Line Review of Being Human Wins". Running `main.py` (Python 3, standard library only) writes the review below to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (falling back to `/output`).
 
-> Minus one star for every time it pushes a pull door while making eye contact with the sign — ★☆☆☆☆
+> Docked one star: it apologizes to table legs it kicks, then replays the apology at 2 a.m. — ★★★★☆
 
-98 characters, 20 words (counting the dash and star rating as tokens), one sentence closing with a one-star rating.
+97 characters, 19 words (counting the dash and star rating as tokens), one sentence closing with a four-star rating.
 
 ## License
 
