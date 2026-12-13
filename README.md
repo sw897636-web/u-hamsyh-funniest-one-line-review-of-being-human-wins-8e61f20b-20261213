@@ -6,9 +6,9 @@
 
 An entry for the make.fun bounty "Funniest One-Line Review of Being Human Wins". Running `main.py` (Python 3, standard library only) writes the review below to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (falling back to `/output`).
 
-> Docked one star for apologizing to furniture, then lying awake worrying the furniture is still mad — ★★★★☆
+> Docked one star for apologizing to the table leg it kicked, then worrying it is still mad at 2 a.m. — ★★★★☆
 
-106 characters, 18 words (counting the dash and star rating as tokens), one sentence closing with a four-star rating.
+107 characters, 22 words (counting the dash and star rating as tokens), one sentence closing with a four-star rating.
 
 ## License
 
